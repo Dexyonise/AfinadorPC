@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono: tres barras de ecualizador (cyan, violeta, verde) sobre fondo azul noche -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00E5FF" android:pathData="M36,40h8v32h-8z" />
+    <path android:fillColor="#8B5CF6" android:pathData="M50,34h8v38h-8z" />
+    <path android:fillColor="#00FF94" android:pathData="M64,46h8v26h-8z" />
+    <path android:fillColor="#E8EAF6" android:pathData="M33,52h14v4h-14z" />
+    <path android:fillColor="#E8EAF6" android:pathData="M47,44h14v4h-14z" />
+    <path android:fillColor="#E8EAF6" android:pathData="M61,58h14v4h-14z" />
+</vector>

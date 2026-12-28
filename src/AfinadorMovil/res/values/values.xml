@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Afinador Móvil</string>
+    <string name="acc_label">Afinador Móvil · caché y vigilante</string>
+    <string name="acc_desc">Solo actúa cuando lanzas una tarea en Afinador Móvil (borrar caché, apagar, detener, restringir, inhabilitar): abre la ficha de la app en Ajustes y pulsa el botón por ti. Además mantiene vivo el vigilante, que cierra en segundo plano, sin abrir ninguna ventana, las apps que apagaste si arrancan solas. Solo lee las pantallas de Ajustes y no guarda ni envía nada.</string>
+
+    <color name="ic_bg">#060B18</color>
+    <!-- Fondo mientras abre la app: el de la paleta Neón -->
+    <color name="fondo">#0B0C16</color>
+
+    <style name="Tema" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/fondo</item>
+        <item name="android:navigationBarColor">@color/fondo</item>
+        <item name="android:colorAccent">#00E5FF</item>
+    </style>
+</resources>

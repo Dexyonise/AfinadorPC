@@ -1,0 +1,20 @@
+# Clave de firma del APK y su contraseña: nunca deben entrar en el historial
+config/
+*.keystore
+
+# Herramientas externas
+tools/
+scrcpy-win64-*/
+.claude/skills/design-taste-frontend/
+
+# Generado y datos locales
+dist/
+logs/
+respaldos/
+temp/
+.taste-skill/
+.claude/settings.local.json
+__pycache__/
+
+# Migración de ajustes de versiones anteriores (temporal)
+src/AfinadorPC/OptimizeMigration.cs
