@@ -33,3 +33,33 @@ Limpia archivos basura, encuentra duplicados y fotos parecidas, administra aplic
 ## Antes de usarlo
 
 Algunas acciones borran archivos sin posibilidad de recuperarlos. Otras pueden desactivar funciones o reducir la seguridad. Revisa cada opción antes de aplicarla. Los cambios de Windows se pueden deshacer, salvo los marcados como permanentes.
+
+## Compilar
+
+**Afinador PC.** Usa el compilador de .NET Framework 4.8, que ya viene con Windows 10 y 11:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\build.ps1
+```
+
+El resultado queda en `dist\AfinadorPC.exe`.
+
+**Afinador Móvil.** Necesita estas carpetas en la raíz del proyecto:
+
+| Carpeta | Contenido |
+|---|---|
+| `tools\jdk-17` | JDK 17 |
+| `tools\android-sdk` | Android SDK con `build-tools\34.0.0` y `platforms\android-34` |
+| `scrcpy-win64-v4.1` | `adb.exe`; solo para instalar en el teléfono o usar `fabrica-movil.ps1` |
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\build-android.ps1
+```
+
+El resultado queda en `dist\AfinadorMovil.apk`. La primera vez se crea una clave de firma en `config\`. Guárdala: sin ella no podrás actualizar la app ya instalada.
+
+**Apps de fábrica por USB.** `scripts\fabrica-movil.ps1` aplica la lista que prepares en el teléfono, después de enseñártela y pedir confirmación.
+
+## Licencia
+
+[MIT](LICENSE). El material de terceros está en [CREDITOS.md](CREDITOS.md).
