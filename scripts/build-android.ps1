@@ -13,7 +13,7 @@ $jar   = Join-Path $sdk 'platforms\android-34\android.jar'
 $ks    = Join-Path $root 'config\afinador-movil.jks'
 $kpass = Join-Path $root 'config\firma.txt'   # contraseña de la clave; las dos cosas quedan fuera de git
 $adb   = Join-Path $root 'scrcpy-win64-v4.1\adb.exe'
-$ver   = '1.8.2'; $code = 14
+$ver   = '1.8.3'; $code = 15
 
 $env:JAVA_HOME = $jdk
 $env:PATH = "$jdk\bin;$env:PATH"

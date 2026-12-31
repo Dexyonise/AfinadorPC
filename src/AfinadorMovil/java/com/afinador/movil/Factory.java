@@ -103,6 +103,9 @@ final class Factory {
         return new int[]{off, total};
     }
 
+    /** Bienestar digital: maneja el modo Hora de dormir. Restringida, no lo apaga a su hora; no aparece en ninguna lista. */
+    static final String WELLBEING = "com.google.android.apps.wellbeing";
+
     /** Nunca se ofrecen: quitarlas puede dejar el teléfono sin arrancar, sin llamadas o sin tienda. */
     static final String[] PROTECTED = {
             "android", "com.android.systemui", "com.android.settings", "com.android.phone", "com.android.vending",
@@ -114,7 +117,7 @@ final class Factory {
             "com.android.keychain", "com.android.certinstaller", "com.sonymobile.xperiasystemserver",
             "com.google.android.apps.turbo", "com.google.android.dialer", "com.google.android.contacts",
             "com.google.android.apps.messaging", "com.sonyericsson.android.camera", "com.google.android.deskclock",
-            "com.afinador.movil"};
+            "com.afinador.movil", WELLBEING};
 
     static boolean isProtected(String pkg) {
         for (String p : PROTECTED) if (p.equals(pkg)) return true;

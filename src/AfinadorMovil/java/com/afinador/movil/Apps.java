@@ -63,7 +63,7 @@ public final class Apps {
         for (ApplicationInfo ai : infos) {
             i++;
             if (p != null && (i % 10) == 0) p.on("Leyendo apps " + i + "/" + infos.size() + "…");
-            if (ai.packageName.equals(ctx.getPackageName())) continue;
+            if (ai.packageName.equals(ctx.getPackageName()) || ai.packageName.equals(Factory.WELLBEING)) continue;
             App a = new App();
             a.pkg = ai.packageName;
             a.uid = ai.uid;

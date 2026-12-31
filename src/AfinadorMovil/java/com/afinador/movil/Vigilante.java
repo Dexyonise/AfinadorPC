@@ -45,7 +45,7 @@ final class Vigilante {
     private static Context ctx;
 
     static boolean enabled(Context c) { return Util.prefs(c).getBoolean(ACTIVO, true); }
-    static Set<String> apagadas(Context c) { return Util.set(c, APAGADAS); }
+    static Set<String> apagadas(Context c) { Set<String> s = Util.set(c, APAGADAS); s.remove(Factory.WELLBEING); return s; }
 
     /** Momento en que la app se detuvo por última vez con Afinador Móvil. */
     static void stopped(Context c, String pkg) {

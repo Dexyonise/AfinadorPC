@@ -28,7 +28,8 @@ $protegidas = @('android', 'com.android.systemui', 'com.android.settings', 'com.
   'com.android.mtp', 'com.android.location.fused', 'com.google.android.ext.services', 'com.android.keychain',
   'com.android.certinstaller', 'com.sonymobile.xperiasystemserver', 'com.google.android.apps.turbo',
   'com.google.android.dialer', 'com.google.android.contacts', 'com.google.android.apps.messaging',
-  'com.sonyericsson.android.camera', 'com.google.android.deskclock', 'com.afinador.movil')
+  'com.sonyericsson.android.camera', 'com.google.android.deskclock', 'com.afinador.movil',
+  'com.google.android.apps.wellbeing')   # maneja el modo Hora de dormir: restringida, no lo apaga a su hora
 $prefijos = @('com.android.providers.', 'com.android.networkstack', 'com.google.android.networkstack', 'com.android.ims',
   'com.qualcomm.qti.ims', 'com.android.cellbroadcast', 'com.google.android.cellbroadcast', 'com.android.wifi', 'com.android.launcher')
 function Es-Protegida($p) { if ($protegidas -contains $p) { return $true }; foreach ($x in $prefijos) { if ($p.StartsWith($x)) { return $true } }; return $false }
