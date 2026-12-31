@@ -15,7 +15,7 @@ namespace AfinadorPC
     {
         public const string SettingKey = "tema";
 
-        // ---- Letra: Noto Sans (la de Hapi), incrustada en el .exe ----
+        // ---- Letra: Noto Sans, incrustada en el .exe ----
         static readonly string[] FontFiles = { "NotoSans-Regular.ttf", "NotoSans-Medium.ttf", "NotoSans-SemiBold.ttf", "NotoSans-Bold.ttf", "NotoSans-ExtraBold.ttf" };
         static FontFamily font;
 
